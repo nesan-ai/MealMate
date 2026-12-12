@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import 'screens/recipe_screens.dart';
 
 void main() {
@@ -14,9 +15,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'MealMate',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.green,
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
       ),
       home: const HomePage(),
     );
@@ -33,11 +32,7 @@ class HomePage extends StatefulWidget {
 class _HomePageState extends State<HomePage> {
   int selectedIndex = 0;
 
-  final pages = const [
-    HomeScreen(),
-    SearchScreen(),
-    FavoritesScreen(),
-  ];
+  final pages = const [HomeScreen(), SearchScreen(), FavoritesScreen()];
 
   @override
   Widget build(BuildContext context) {
@@ -48,6 +43,7 @@ class _HomePageState extends State<HomePage> {
         actions: [
           IconButton(
             icon: const Icon(Icons.info_outline),
+            tooltip: 'About MealMate',
             onPressed: () {
               showAboutDialog(
                 context: context,
@@ -78,14 +74,8 @@ class _HomePageState extends State<HomePage> {
           });
         },
         items: const [
-          BottomNavigationBarItem(
-            icon: Icon(Icons.home),
-            label: 'Home',
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.search),
-            label: 'Search',
-          ),
+          BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
+          BottomNavigationBarItem(icon: Icon(Icons.search), label: 'Search'),
           BottomNavigationBarItem(
             icon: Icon(Icons.favorite),
             label: 'Favorites',
@@ -95,4 +85,3 @@ class _HomePageState extends State<HomePage> {
     );
   }
 }
-
