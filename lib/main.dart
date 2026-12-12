@@ -53,10 +53,9 @@ class _HomePageState extends State<HomePage> {
                 context: context,
                 applicationName: 'MealMate',
                 applicationVersion: '1.0',
-                applicationIcon: const Icon(
-                  Icons.restaurant_menu,
-                  size: 45,
-                  color: Colors.green,
+                applicationIcon: const CircleAvatar(
+                  radius: 35,
+                  backgroundImage: AssetImage("assets/profile.png"),
                 ),
                 children: const [
                   Text('Name: Karki Nishan'),
