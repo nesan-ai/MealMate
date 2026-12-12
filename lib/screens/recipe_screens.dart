@@ -363,6 +363,7 @@ class _SearchScreenState extends State<SearchScreen> {
           padding: const EdgeInsets.all(12),
           child: TextField(
             controller: controller,
+            textInputAction: TextInputAction.search,
             onSubmitted: (_) => search(),
             decoration: InputDecoration(
               hintText: 'Search meal name',
@@ -434,3 +435,4 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
     );
   }
 }
+
