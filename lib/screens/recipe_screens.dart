@@ -155,6 +155,7 @@ class MealList extends StatelessWidget {
               height: 60,
             ),
             title: Text(meal.name),
+            subtitle: Text(meal.area),
             trailing: const Icon(Icons.chevron_right),
             onTap: () async {
               await Navigator.push(
